@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@layer components {
+  .primary-bnt {
+    @apply bg-yellow-200 font-semibold px-6 py-3 rounded-full
+    hover:!scale-100 hover:!shadow duration-300; 
+  }
+
+    .primary-bnt2 {
+    @apply bg-purple-200 font-semibold px-6 py-3 rounded-full
+    hover:!scale-100 hover:!shadow duration-300; 
+  }
+}
+
+@utility container {
+  max-width: 1400px; /* Example: Set a custom max-width */
+  padding-left: 1rem;
+  padding-right: 1rem;
+  margin-top: 40px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+@layer utilities {
+  .hero-bg-color {
+    @apply bg-gradient-to-r from-gray-300/80 to-gray-100 
+     dark:text-white;
+  }
+}
+
+@theme {
+  --color-unicorn: #C0C0C0;
+  --color-lavander: #E6E6FA;
+}
+
+body{
+  background-color: #F5F5F5;
+}
+
