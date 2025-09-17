@@ -26,7 +26,7 @@ export function Slider({ children }) {
         {totalSlides > maxSlidesToShow && (
           <button
             onClick={prevSlide}
-            className="bg-gray-800 bg-opacity-50 text-white p-2 rounded-full hover:bg-opacity-75 transition-all flex-shrink-0"
+            className="cursor-pointer bg-gray-800 bg-opacity-50 text-white p-2 rounded-full hover:bg-opacity-75 transition-all flex-shrink-0"
             aria-label="Slide anterior"
             disabled={currentIndex === 0}
           >
@@ -60,7 +60,7 @@ export function Slider({ children }) {
         {totalSlides > maxSlidesToShow && (
           <button
             onClick={nextSlide}
-            className="bg-gray-800 bg-opacity-50 text-white p-2 rounded-full hover:bg-opacity-75 transition-all flex-shrink-0"
+            className="cursor-pointer bg-gray-800 bg-opacity-50 text-white p-2 rounded-full hover:bg-opacity-75 transition-all flex-shrink-0"
             aria-label="Próximo slide"
             disabled={currentIndex >= indexMax}
           >
