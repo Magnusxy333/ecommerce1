@@ -10,6 +10,8 @@ import blader2 from '../../../public/images/pngs_cards/liquidificador01_1.png';
 import toster3 from '../../../public/images/pngs_cards/torradeira03_1.png';
 import toster4 from '../../../public/images/pngs_cards/torradeira04_1.png';
 import toster5 from '../../../public/images/pngs_cards/torradeira05_1.png';
+import batedeira1 from '../../../public/images/pngs_cards/batedeira1.png';
+import batedeira2 from '../../../public/images/pngs_cards/batedeira2.png';
 
 /*
   const CardContent = [
@@ -299,7 +301,7 @@ export function CardSlides() {
             {/* Container da imagem */}
             <div className="relative h-56 bg-gray-100 flex justify-center items-center group">
               <img
-                src={blader}
+                src={batedeira1}
                 alt="Liquidificador 1400 Full Oster Preto"
                 className="cursor-pointer h-40 object-contain transition-transform duration-300 group-hover:scale-110"
               />
@@ -360,7 +362,7 @@ export function CardSlides() {
             {/* Container da imagem */}
             <div className="relative h-56 bg-gray-100 flex justify-center items-center group">
               <img
-                src={blader}
+                src={batedeira2}
                 alt="Liquidificador 1400 Full Oster Preto"
                 className="cursor-pointer h-40 object-contain transition-transform duration-300 group-hover:scale-110"
               />
